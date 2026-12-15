@@ -1,11 +1,11 @@
 pipeline {
     agent any
     stages {
-        stage('build') {
+        stage('run') {
             steps {
-                echo "This pipeline script triggered via GitHub webhook-$NODE_NAME"
-                sh 'echo Integrating Jenkins Pipeline with GitHub Webhook using Jenkinsfile'
-                sh "mkdir halit-$NODE_NAME-new"
+                echo 'Welcome to Jenkins'
+                sh 'python3 --version'
+                sh 'python3 pipeline.py'
             }
         }
     }
